@@ -35,6 +35,10 @@ For conda, these could correspond to
 
 - Local: This might correspond to environment specific configuration.
 
+We also might want separate configuration for the different app types.
+
+Right now, we also allow to configure certain things with environment
+variables.
 
 ## Syntax
 
