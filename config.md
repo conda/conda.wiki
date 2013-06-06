@@ -41,3 +41,23 @@ For conda, these could correspond to
 Git uses its own special syntax.  Conda uses yaml.  We should continue to use
 yaml, because it is really easy to read and write from it with the `yaml`
 module.
+
+## Errors
+
+Git config has the following types of errors (from the `git help config` manpage):
+
+1. The config file is invalid (ret=3),
+
+2. can not write to the config file (ret=4),
+
+3. no section or name was provided (ret=2),
+
+4. the section or key is invalid (ret=1),
+
+5. you try to unset an option which does not exist (ret=5),
+
+6. you try to unset/set an option for which multiple lines match (ret=5), or
+
+7. you try to use an invalid regexp (ret=6).
+
+On success, the command returns the exit code 0.
