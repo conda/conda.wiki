@@ -3,7 +3,7 @@
 These are the characteristics of `git config`, which we want to emulate in
 conda.
 
-## Refernces
+## References
 
 `git help config` has all the information.  http://git-scm.com/book/ch1-5.html
 is also a good reference.
