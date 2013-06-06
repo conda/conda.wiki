@@ -113,3 +113,7 @@ Git config has the following types of errors (from the `git help config` manpage
 7. you try to use an invalid regexp (ret=6).
 
 On success, the command returns the exit code 0.
+
+# Internals
+
+http://www.infoq.com/articles/5-config-mgmt-best-practices is a good read.
