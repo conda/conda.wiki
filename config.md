@@ -18,7 +18,8 @@ version take precedence.
 
 - Global: writes to `~/.gitconfig`
 
-- Local: writes to the repository `.git/config`.
+- Local: writes to the repository `.git/config`. If no file option is given to
+  `git config`, `--local` is the default.
 
 (these locations are a little different on Windows)
 
