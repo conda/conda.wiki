@@ -34,3 +34,10 @@ For conda, these could correspond to
   "global", but maybe there's a good reason for it.
 
 - Local: This might correspond to environment specific configuration.
+
+
+## Syntax
+
+Git uses its own special syntax.  Conda uses yaml.  We should continue to use
+yaml, because it is really easy to read and write from it with the `yaml`
+module.
