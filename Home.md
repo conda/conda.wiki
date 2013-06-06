@@ -1,3 +1,5 @@
 Welcome to the conda wiki!
 
-[[config]]
+Pages:
+
+- [Configuration](config)
