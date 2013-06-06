@@ -44,7 +44,36 @@ variables.
 
 Git uses its own special syntax.  Conda uses yaml.  We should continue to use
 yaml, because it is really easy to read and write from it with the `yaml`
-module.
+module.  Git's format consists of sections with one or more key value pairs
+(the same key can be duplicated in the same section).  yaml is similar, but
+much more extensive (items in each section do not need to be key value
+pairs).
+
+## Operations
+
+There are four basic operations in the git configuration system.
+
+- query: Read the value of the option.  In git config, this is called
+  `--get`.  This also gives the default if no configuration option is
+  explicitly set in any of the config files.  There are the following variants
+  of `--get`:
+
+  - `--get`: get a single value for a key. Errors if there is not exactly one value.
+  - `--get-all`: get multiple values for a key.
+  - `--get-regexp`: same as `--get-all`, but interprets the input as a
+    regular expression.  There are some case sensitivity issues here (see the
+    gitconfig manpage).
+
+- set: This adds a new option without altering existing ones.  The option is
+  called `--add`.
+
+- replace: replace options. The option is called `--replace-all`.  It replaces
+  all options with the given key.  You can also give a regular expression to
+  match the value against, and only those values will be replaced.
+
+- unset: deletes the key. There is `--unset`, which removes one line, and
+  `--unset-all`, which removes all lines.  `--unset` does not work if there is
+  more than one line.
 
 ## Errors
 
