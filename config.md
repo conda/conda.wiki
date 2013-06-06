@@ -65,7 +65,9 @@ There are four basic operations in the git configuration system.
     gitconfig manpage).
 
 - set: This adds a new option without altering existing ones.  The option is
-  called `--add`.
+  called `--add`.  One thing that does not seem to be handled is the
+  difference between prepending an option and appending it, which can matter
+  in conda for things like channels where the order matters.
 
 - replace: replace options. The option is called `--replace-all`.  It replaces
   all options with the given key.  You can also give a regular expression to
@@ -74,6 +76,23 @@ There are four basic operations in the git configuration system.
 - unset: deletes the key. There is `--unset`, which removes one line, and
   `--unset-all`, which removes all lines.  `--unset` does not work if there is
   more than one line.
+
+## Sections
+
+In git, the sections are organized categorically, like `core`, `diff`, `http`,
+`gui`, etc.  The current conda sections (`channels` and `environments`)
+actually correspond to the keys in the git system.
+
+In conda, we will not have sections (at least for now).  The key value pairs
+in the conda system will correspond to the section header being the key, and
+the items under the section being the value.
+
+## Other
+
+Some other useful things
+
+- `--list`: Lists all configuration items.  They are output in a way that can
+  be input back to `git config`.
 
 ## Errors
 
