@@ -2,7 +2,7 @@
 |------|---------------------------|
 |Authors| Travis Swicegood |
 |Status| WIP |
-|Discussion| https://github.com/conda/conda/issues/#TODO |
+|Discussion| https://github.com/conda/conda/issues/1145 |
 |Implementation| |
 
 ## Goal
