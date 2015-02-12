@@ -17,4 +17,4 @@ Pronunciation
 -------------
 CEP is to be pronounced `/siːp/` (i.e., "seep")
 
-If you have doubts about how to actually pronounce it, here you have a reference (we accept UK and US pronunciations): http://dictionary.cambridge.org/pronunciation/british/beep.  Also, this follows in the pattern of [BEPs](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals) pronunciation.
+If you have doubts about how to actually pronounce it, this follows in the pattern of [BEPs](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals) pronunciation.
