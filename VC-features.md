@@ -34,6 +34,6 @@ A key indicator that you've forgotten this dependency is if your package fails t
 Templating
 ==========
 
-Users have suggested that Conda's Jinja2 support makes this much nicer to use, and also easier to maintain: https://github.com/conda/conda-recipes/pull/362#issuecomment-149982478
+Users have suggested that Conda's Jinja2 support makes this much nicer to use, and also easier to maintain: https://github.com/conda/conda-recipes/pull/362#issuecomment-149982478. More detailed documentation and a request for comment can be found in issue https://github.com/conda/conda/issues/1959.
 
 This needs further documentation - we welcome PRs and examples.
