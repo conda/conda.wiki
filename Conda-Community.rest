@@ -1,4 +1,4 @@
-These conda tools are created and managed by the amazing members of the conda community.
+Organizations, tools, and repositories created and managed by the amazing members of the conda community.
 
 
 -------------
