@@ -1,0 +1,73 @@
+These conda tools are created and managed by the amazing members of the conda community.
+
+
+-------------
+Organizations
+-------------
+
+conda-forge
+    `conda-forge.github.io <https://conda-forge.github.io/>`_
+
+    A github organization containing repositories of conda recipes. Each repository, also known as a feedstock, knows how to build itself using freely available (to open source software) CI services.
+
+
+
+
+
+--------
+Projects
+--------
+
+anaconda-list-distributions
+    `github.com/pelson/anaconda-list-distributions <https://github.com/pelson/anaconda-list-distributions>`_
+
+    Give a name of an anaconda channel, and it will print out all of the distributions available, ordered by upload date. This view is helpful for managing a complex channel.
+
+
+conda-build-all
+    `github.com/SciTools/conda-build-all <https://github.com/SciTools/conda-build-all>`_
+
+    A conda subcommand which allows multiple distributions to be built (and uploaded) in a single command. It makes use of the underlying machinery developed for conda build, but has a number of advantages.
+
+
+conda-execute
+    `github.com/pelson/conda-execute <https://github.com/pelson/conda-execute>`_
+
+    Write a script, annotate it with some comment metadata about the execution environment required, and run it with conda-execute. conda-execute will use conda to resolve and create a unique temporary environment, then run the script within it.
+
+
+conda-gitenv
+    `github.com/SciTools/conda-gitenv <https://github.com/SciTools/conda-gitenv>`_
+
+    Track environment specifications using a git repo.  conda gitenv is a designed to simplify the deployment centrally managed conda environments. Rather than expecting a sysadimn to administer appropriate conda commands on a live system, it decouples the conda update phase from the actual deployment, giving users the ability to review and prepare for any forthcoming changes.
+
+
+centrally-managed-conda
+    `github.com/pelson/centrally-managed-conda <https://github.com/pelson/centrally-managed-conda>`_
+
+    Miscellaneous tools useful to manage air-gapped conda environments.
+
+
+conda-smithy
+    `github.com/conda-forge/conda-smithy <https://github.com/conda-forge/conda-smithy>`_
+
+    A tool for combining a conda recipe with configurations to build using freely hosted CI services into a single repository.
+
+
+conda-testenv
+    `github.com/SciTools/conda-testenv <https://github.com/SciTools/conda-testenv>`_
+
+    Run the tests of all packages installed in a conda environment. Especially useful for catching cases of badly installed packages, particularly those which poorly define their dependencies (e.g. a package claims to run with "numpy", but actually only runs with "numpy >=1.9").
+
+
+
+
+--------------------------
+Notable Conda Recipe Repos
+--------------------------
+
+IOOS conda recipes
+    `github.com/ioos/conda-recipes <https://github.com/ioos/conda-recipes>`_
+
+raspberrypi-conda-recipes
+    `github.com/pelson/raspberrypi-conda-recipes <https://github.com/pelson/raspberrypi-conda-recipes>`_
