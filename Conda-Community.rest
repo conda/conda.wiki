@@ -67,6 +67,11 @@ xonda
 
     A thin wrapper around conda for use with xonsh. It provides tab completion for most features and also will tab-complete activate/select calls for environments.
 
+conda-devenv
+    `https://github.com/ESSS/conda-devenv <https://github.com/ESSS/conda-devenv>`_
+
+    Manage multiple ``environment.yml``-like files, making it suitable to work with multiple projects in ``develop`` mode. Supports environment variables and Jinja 2 syntax.
+
 
 --------------------------
 Notable Conda Recipe Repos
