@@ -27,13 +27,13 @@ anaconda-list-distributions
 
 
 conda-build-all
-    `github.com/SciTools/conda-build-all <https://github.com/SciTools/conda-build-all>`_
+    `github.com/conda-tools/conda-build-all <https://github.com/conda-tools/conda-build-all>`_
 
     A conda subcommand which allows multiple distributions to be built (and uploaded) in a single command. It makes use of the underlying machinery developed for conda build, but has a number of advantages.
 
 
 conda-execute
-    `github.com/pelson/conda-execute <https://github.com/pelson/conda-execute>`_
+    `github.com/conda-tools/conda-execute <https://github.com/conda-tools/conda-execute>`_
 
     Write a script, annotate it with some comment metadata about the execution environment required, and run it with conda-execute. conda-execute will use conda to resolve and create a unique temporary environment, then run the script within it.
 
