@@ -52,3 +52,5 @@ build:
 ```
 
 * Teach conda about that metadata, and have it show warnings when it is installing a package marked with end_of_life.  These warnings should also show up when conda-build is using conda to create environments.
+
+* as a general rule, provide 12 months from the date of adding end_of_life metadata until actually replacing that package with something that has different functionality.
