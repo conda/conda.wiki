@@ -5,7 +5,7 @@
 |Discussion| *#TODO* |
 |Implementation| |
 
-In transitioning to Conda-forge recipes for the Anaconda distribution, we have needed to resolve several name differences between conda-forge and internal names.  There are instances of old internal names being replaced by conda-forge names, and also instances of conda-forge names being replaced by internal names.
+In transitioning to Conda-forge recipes for the Anaconda distribution, we have needed to resolve several package name differences between the conda-forge and defaults channels.  There are instances of old defaults names being replaced by conda-forge names, and also instances of conda-forge names being replaced by defaults names.
 
 ## Maintaining connections:
 
