@@ -2,4 +2,4 @@ Welcome to the conda wiki!
 
 Pages:
 
-- [Configuration](wiki/config)
+- [Developer FAQ](wiki/Developer-FAQ)
